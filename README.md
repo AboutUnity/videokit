@@ -1,3 +1,13 @@
+## Fork 同步记录 · 2026-12-23
+
+- 更新前的包版本为 0.0.17，Fork 提交为 [`0b2193bd7f23d743e0e03a5184b4a8323f38ee46`](https://github.com/videokit-ai/videokit/commit/0b2193bd7f23d743e0e03a5184b4a8323f38ee46)。
+- 本次保留的上游正式版本为 1.0.13，对应提交为 [`a273a22636e3781c23a635ac437bb6a53b1355f6`](https://github.com/videokit-ai/videokit/commit/a273a22636e3781c23a635ac437bb6a53b1355f6)。
+- 旧版 0.0.17 保留在 [archive/v0.0.17](https://github.com/AboutUnity/videokit/tree/archive/v0.0.17)，包名为 `ai.natml.videokit`。
+- 旧版 UPM 地址为 `https://github.com/AboutUnity/videokit.git#archive/v0.0.17`。
+- 新版包名为 `ai.videokit.videokit`，UPM 地址为 `https://github.com/AboutUnity/videokit.git?path=/Packages/ai.videokit.videokit#main`。
+
+----
+
 # VideoKit
 
 [![Better Stack Badge](https://uptime.betterstack.com/status-badges/v1/monitor/1o2on.svg)](https://uptime.betterstack.com/?utm_source=status_badge)
